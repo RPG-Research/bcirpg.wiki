@@ -6,6 +6,10 @@ Code Repository & Version Handling:
 Narrative Outline Phase:
 * Narrative Branching Tool: Twine from http://twinery.org/
 
+Flowcharts, OOD/UML:
+* Basic flowcharts: Libre Office Draw: 
+* UML: ______
+
 Neverwinter Nights phase:
 * NWN: Enhanced Edition (NWN:EE) from Steam (not GoG, Beamdog, or others): https://store.steampowered.com/app/704450/Neverwinter_Nights_Enhanced_Edition/ - the base $20 version is acceptable for developers, though if you can afford the bundle ($53) may be worth it for additional experience and ideas).
 
