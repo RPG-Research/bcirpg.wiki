@@ -1,4 +1,3 @@
-# EXECUTIVE SUMMARY
 RPG Research volunteers and other contributors will create through multiple phases of development a solo and multiplayer adventure that furthers the vision and mission statements of the organization and helps train our
 volunteer staff to use ERPGs to achieve these goals.
 
