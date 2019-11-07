@@ -58,21 +58,21 @@ Risk: never finishing / not having the staff to finish
 Opportunity: we create a platform that is useful to us for our training and our clients
 * Something that is useful for others to use
 * We get recognition for the creation of something of value by the broader community
-● Potential licensing opportunities
-● Potential partnerships
+* Potential licensing opportunities
+* Potential partnerships
 
 #DELIVERABLES
 
 3 Phases of deliveriables, a NWN:EE version of the storyline, a new toolset that enables development and delivery of: a text-only version of the storyline, and finally a more graphical version of the storyline.
 
 ##Phase 1
-● A completely working interactive NWN perpetual world multiplayer module that meets a specific checklist of
+* A completely working interactive NWN perpetual world multiplayer module that meets a specific checklist of
 goals as detailed in the technical scope
 
 ##Phase 2
-● A completely working beginning, middle, and end text-based combat and activity and NPC interactive solo
+* A completely working beginning, middle, and end text-based combat and activity and NPC interactive solo
 adventure module that runs cross-platform and works for both solo and multiplayer and can be hosted on a
 server
 
 ##Phase 3
-● As per Phase 2 but with either activated live action video or animations bringing Phase 2 to visual life
+* As per Phase 2 but with either activated live action video or animations bringing Phase 2 to visual life
