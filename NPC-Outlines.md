@@ -6,7 +6,7 @@ Mercenary King of Naples.
 [[Antonio]]
 
 [[Ariel]]
-Prospero's faithful servant
+Prospero's faithful fairy servant
 
 [[Caliban]]
 Prospero's grudging servant.
@@ -18,7 +18,7 @@ Alonso's son, falls in love with Miranda.
 Prospero's daughter
 
 [[Prospero]]
-Prospero's coniving brother, Duke of Milan.
+Magician and ex-Duke of Milan.
 
 [[Sebastian]]
 
