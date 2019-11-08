@@ -16,7 +16,11 @@ Outline
 
 [[Narrative Flowchart]] diagram
 
-[[Game Outline]] summary
+[[NPC Outlines]]
+
+[[PC Creation Outlines]]
+
+[[Game Play Outline]] summary
 
 [[UML Documents]]
 
