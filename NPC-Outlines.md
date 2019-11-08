@@ -27,7 +27,7 @@ Magician and ex-Duke of Milan.
 # [[Sebastian]]
 King Alonso's brother. Envies Alonso's crown.
 
-[[Sycorax]]
+# [[Sycorax]]
 Vicious & powerful witch of Caliban. (died several years before these events - unseen in The Tempest) 
 
 # [[Stephano]]
