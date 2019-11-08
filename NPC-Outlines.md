@@ -9,6 +9,9 @@ Prospero's brother. Attacked Prospero long ago (leading to Prospero's fleeing), 
 # [[Ariel]]
 Prospero's faithful fairy servant
 
+# [[The Boatswain]]
+...
+
 # [[Caliban]]
 Prospero's grudging servant.
 
