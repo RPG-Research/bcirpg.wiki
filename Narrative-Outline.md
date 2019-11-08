@@ -5,7 +5,20 @@ Here is one that may be good enough for you, plus it includes the text to help m
 
 https://speak-the-speech.org/the-readings/the-tempest/
 
+Video: https://www.youtube.com/watch?v=4qheHYn3rLY&list=PLT6zlV94UtITIScdLQ_8FzJcsUrjZQbH6 
+
 Also Spark Notes for reference (but please do listen/read the full version!):  https://www.sparknotes.com/shakespeare/tempest/summary/
+
+
+# Very Basic Outline
+* PCs shipwrecked by storm on unknown island.
+* Watched by unseen "spirit" Ariel.
+* Hear strange sounds and musics.
+* Strange animals.
+* Travel on foot across island over various obstacles.
+* Run into strange creatures.
+* Have to unravel riddles.
+* Run into other survivors scattered across the island (other key NPCs).
 
 
 
