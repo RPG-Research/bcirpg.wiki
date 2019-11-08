@@ -7,7 +7,8 @@ https://speak-the-speech.org/the-readings/the-tempest/
 
 # Video References
 * Lighthearted interpretation https://www.youtube.com/watch?v=4qheHYn3rLY&list=PLT6zlV94UtITIScdLQ_8FzJcsUrjZQbH6 
-* Darker interpretation https://www.youtube.com/watch?v=slvIfbCWcS0
+* Darker more modern interpretation https://www.youtube.com/watch?v=slvIfbCWcS0
+* Animated summary https://www.youtube.com/watch?v=kAZKIpWGN_Q&list=PL8oU3hYrMZtGy1gZxornF9h-Luv62aelc&index=6
 
 Also Spark Notes for reference (but please do listen/read the full version!):  https://www.sparknotes.com/shakespeare/tempest/summary/
 
