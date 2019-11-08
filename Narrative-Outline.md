@@ -10,7 +10,7 @@ Video: https://www.youtube.com/watch?v=4qheHYn3rLY&list=PLT6zlV94UtITIScdLQ_8FzJ
 Also Spark Notes for reference (but please do listen/read the full version!):  https://www.sparknotes.com/shakespeare/tempest/summary/
 
 
-# Very Basic Outline
+# Very Basic Adventure Outline
 * PCs shipwrecked by storm on unknown island.
 * Watched by unseen "spirit" Ariel.
 * Hear strange sounds and musics.
@@ -47,12 +47,10 @@ Also Spark Notes for reference (but please do listen/read the full version!):  h
 
 
 
-# Tempest Plot Diagram
+# Referenced Tempest Plot Diagram
 
 
-
-
-# Introduction
+## Introduction
 
 1. King Alonso's ship encounters a tempest.
 
