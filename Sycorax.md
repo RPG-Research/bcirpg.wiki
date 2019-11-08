@@ -1,0 +1,3 @@
+ "an ancient and foul witch native to Algiers, and banished to the island for practising sorcery "so strong / That [she] could control the Moon".[1] Prospero further relates that many years earlier, sailors had brought her to the island, while she was pregnant with her bestial son, Caliban, and abandoned her there, as by some ambiguous reason, she was spared being put to death. She proceeded to enslave the spirits there, chief among them Ariel, whom she eventually imprisoned in a pine tree for disobedience. Sycorax birthed Caliban and taught him to worship the demonic god Setebos. She dies long before the arrival of Prospero and his daughter, Miranda."
+
+https://en.wikipedia.org/wiki/Sycorax
