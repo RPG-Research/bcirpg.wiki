@@ -1,37 +1,36 @@
 
 
-[[Alonso]]
+#[[Alonso]]
 Mercenary King of Naples. Father of Ferdinand. Plotted against Prospero long ago leading to Prospero's exile.
 
-[[Antonio]]
+#[[Antonio]]
 Prospero's brother. Attacked Prospero long ago (leading to Prospero's fleeing), and took the throne as false Duke of Milan.
 
-[[Ariel]]
+#[[Ariel]]
 Prospero's faithful fairy servant
 
-[[Caliban]]
+#[[Caliban]]
 Prospero's grudging servant.
 
-[[Ferdinand]]
+#[[Ferdinand]]
 Alonso's son, falls in love with Miranda.
 
-[[Gonzalo]]
+#[[Gonzalo]]
 Kindly old Gonzalo, had helped Prospero escape escape.
 
-
-[[Miranda]]
+#[[Miranda]]
 Prospero's daughter. Grew up on island, remembers none of her past.
 
-[[Prospero]]
+#[[Prospero]]
 Magician and ex-Duke of Milan.
 
-[[Sebastian]]
+#[[Sebastian]]
 King Alonso's brother. Envies Alonso's crown.
 
-[[Stephano]]
+#[[Stephano]]
 Butler of Alonso. Kind but vain.
 
-[[Trinculo]]
+#[[Trinculo]]
 Jester of Alonso, always making jokes.
 
 
