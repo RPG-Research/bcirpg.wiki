@@ -22,69 +22,69 @@ Also Spark Notes for reference (but please do listen/read the full version!):  h
 
 
 
-#PC Introduction
+# PC Introduction
 
 
 
-#PC Opening Scene
-
-
-
-
-#PC Washed onto the Shore
-
-
-
-#Assessing resources & what to do next
+# PC Opening Scene
 
 
 
 
-#
+# PC Washed onto the Shore
+
+
+
+# Assessing resources & what to do next
+
+
+
+
+# ...
 
 
 
 
 
 
-Tempest Plot Diagram
+# Tempest Plot Diagram
 
 
 
 
-Introduction
+# Introduction
 
-1 King Alonso's ship encounters a tempest.
+1. King Alonso's ship encounters a tempest.
 
-Rising Action
+## Rising Action
 
-2 Prospero tells Miranda of their exile to the island.
+2. Prospero tells Miranda of their exile to the island.
 
-3 Ferdinand reaches shore where he and Miranda fall in love.
+3. Ferdinand reaches shore where he and Miranda fall in love.
 
-4 The king and his men arrive on shore.
+4. The king and his men arrive on shore.
 
-5 Alonso mourns the certain death of his son.
+5. Alonso mourns the certain death of his son.
 
-6 Antonio and Sebastian plot to kill Alonso.
+6. Antonio and Sebastian plot to kill Alonso.
 
-7 Caliban, Stephano, and Trinculo plot to kill Prospero.
+7. Caliban, Stephano, and Trinculo plot to kill Prospero.
 
-8 At the magic feast the men's past treachery is exposed.
+8. At the magic feast the men's past treachery is exposed.
 
-Climax
+## Climax
 
-9 Prospero throws a masque to celebrate the coming wedding.
+9. Prospero throws a masque to celebrate the coming wedding.
 
-Falling Action
+## Falling Action
 
-10 Prospero forgives all the offending parties.
+10. Prospero forgives all the offending parties.
 
-11 Alonso approves of Ferdinand and Miranda's wedding.
+11. Alonso approves of Ferdinand and Miranda's wedding.
 
-Resolution
+## Resolution
 
-12 Prospero asks the audience to release him by applauding.
+12. Prospero asks the audience to release him by applauding.
 
 
 Reference: https://www.coursehero.com/lit/The-Tempest/plot-summary/ 
