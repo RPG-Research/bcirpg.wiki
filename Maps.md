@@ -7,5 +7,5 @@ Here are the various reference maps we will be using.
 
 Third-party source maps:
 
-[Topo Map](https://w3.rpgresearch.com/downloads/public/project-ilmatar/bermuda_topographic_map-en.png)
+[Topo Map](https://www.mapsland.com/maps/north-america/bermuda/large-detailed-topographical-map-of-bermuda.jpg)
 
