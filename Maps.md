@@ -19,7 +19,7 @@ Here are the various reference maps we will be using.
 
 [[F4]] [[]] () = developer
 
-[[F6]] [[Caliban Square]] (Medium Size) = [[Hawke Robinson]]
+[[F6]] [[Caliban Square]] (Medium Size) Tileset: [[Desert Tileset]] = [[Hawke Robinson]]
 
 
 
