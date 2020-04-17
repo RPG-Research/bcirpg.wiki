@@ -10,3 +10,21 @@ Here are the various reference maps we will be using.
 
 [Topo Map](https://www.mapsland.com/maps/north-america/bermuda/large-detailed-topographical-map-of-bermuda.jpg)
 
+
+
+
+~~Developer Map Assignment (by die roll)
+
+
+
+[[F4]] [[]] () = developer
+
+[[F6]] [[Caliban Square]] (Medium Size) = [[Hawke Robinson]]
+
+
+
+
+
+
+
+
