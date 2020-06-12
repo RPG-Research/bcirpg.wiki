@@ -18,7 +18,8 @@ Game Toolset Creation:
 
 Game Development & Deployment:
 * Deployment engine toolset: Godot from https://godotengine.org/
-
+* Development language: C++ and specialized Godot scripts GDScript and Visual Scripting
+* IDE: Visual Studio Code
 
 
 
