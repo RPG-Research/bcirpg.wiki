@@ -22,7 +22,7 @@ Game Development & Deployment:
 * IDE: Visual Studio Code
 
 Naming Convention for Modules:
-* Ilmatar<hyphen><phase><gridcoord><CamelCaseTitle>.mod
+* Ilmatar-p(phaseNumber)(GridCoord)(CamelCaseTitle).mod
 * Example: Ilmatar-p1F6Caliban.mod meaning Ilmatar Phase 1, Grid F6, containing Caliban
 
 
