@@ -55,7 +55,79 @@ Phase 1, the NWN prototype is nearing completion and should wrap up in the next 
 
 Then we move on to phase 2, developing the toolset we need from scratch. 
 
-When that is finished, we use that toolset (there
+When that is finished, we use that toolset (there.....
+discord truncated and lost the next few paragraphs, I need to rebuild this 
+....
+.....
+....
+.....
+
+
+
+
+Origin Story
+
+This version started in my head about 8 or 12 years ago when I was talking with Patty who in the past used to be VP at Mattel for the Barbie and He-man products. 
+
+She wanted me to develop a tablet-based turn-based RPG for her rehab facilities specifically for teenage girls dealing with substance, dysmophia, and similar in-patient issues, as part of her facilities treatment programs. 
+
+I unfortunately had to tell her I didn't have the people or connections any more for the software development necessary, but I could help with the scoping, development, management, and therapeutic testing of it. 
+
+She then began talking to game development companies she had worked with previously.  But a wacky trend in the US software developer's industry was making that problematic (have spoken about this on some of my blogs over the years). She was getting increasingly frustrated trying to find a team that wasn't demanding to take away some of her rights to her intellectual property (IP).  So I started contacting people trying to put my own team together.
+
+Then she fell and had a severe head injury, wiring her jaw shut, and brain injury. After several attempts to contact her, she was not well enough to proceed, so the project was set aside. 
+
+During this process, I had spoken with ZOE's Ben Dobyns and Matt Vancil about the potential to shoot live-action scenes that could be added to the game in the "Dirk the Daring" style based on the player's choices. Folks were excited about it, and it turned out Andy Dopieralski and Matt had prior experience with a similar style.
+
+That all stopped when Patty fell.
+
+But  I always regretted that I couldn't say yes to being able to develop it, and how impossible it was for her to find any other developers who "got it" enough to be able to help. I did the work pro-bono, but it was slated through investors she was lining up to be a fully paying gig for everyone involved.
+
+So ever since I have been trying to build up the infrastructure and network over the years so that if something like that happens again, I could say yes. 
+
+Meanwhile, over the decades all my work with people with disabilities, I kept being frustrated with how few games did anything considerate of people with physical disabilities, brain injuries or slow cognitive speeds, or other needs. 
+
+I have been involved with role-playing games since 1977.
+I have been involved with software development since 1979.
+I have been involved with long-term care facilities briefly in 1979 for a few months, and then increasingly since 1989/1990.
+I have been involved with Therapeutic Recreation / Recreation Therapy since 2004.
+
+For about 16 years I've been dabbling with EEG / Bio/neuro-feedback equiipment interfacing with music and games.  I gathered up various EEG interface equipment, and dabbled with a variety of commercial and opensource hardware and software.
+
+Nowadays people call this Brain-Computer Interface (BCI) (The buzzwords keep changing each decade).
+
+When I started seeing the more consumer-grade, more affordable and user friendly, BCI equipment, that is when I thought maybe we could make this a reality at last.   
+
+Alas, still nobody knows about us exposure-wise, and we have no funding, so we are once again relying on the 100% volunteer model I've used with RPG Research and other projects.  This is hit or miss, depending if we get critical mass, and enough truly dedicated and reliable people with good ethics.
+
+Fortunately this one has had better attendance and the volunteers have stuck to it better than a number of other projects I've tried this way.
+
+There is some "enlightened self-interest" on their part. 
+
+The volunteers are mostly either currently in college, or just graduated, with computer science / software developer degrees.
+
+Of course nobody will hire them until they have 2-3 years real-world work experience. But how do they get that real-world work experience if nobody will hire them? 
+
+So that is the majority of our team, and then I have to draw on my decades of experience to help guide them along.
+
+So far it is working better than expected. 
+
+I hope when we go to the more challenging next phase we can hang on to folks, and better yet get even more people on board, with the core 10 as the guides for the new ones.  I hope.  We'll see.  Time will tell.
+
+I expect Phase 2 will take 2-3 years to be ready for public use (only if current momentum is maintained). It could be sooner if more people help, or longer if we experience significant attribtion.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
