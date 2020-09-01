@@ -1,6 +1,6 @@
 [[Executive Summary]]
 
-#BUSINESS SCOPE
+[[BUSINESS SCOPE]]
 
 #PROJECT TITLE
 [[Ilmatar]]
