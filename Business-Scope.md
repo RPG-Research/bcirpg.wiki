@@ -1,6 +1,12 @@
+Website: [[https://bcirpg.com]]
+
 [[Executive Summary]]
 
 [[BUSINESS SCOPE]]
+
+[[Technical Scope]]
+
+[[Technical Specification]]
 
 #PROJECT TITLE
 [[Ilmatar]]
