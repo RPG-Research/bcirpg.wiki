@@ -1,5 +1,18 @@
 Through multiple meetings, analysis, process of elimination following scope guidelines, the following tools were found to be the best match to meeting our development goals. This may be adjusted as experience and further research dictates.
 
+Tools we're using for development (this will be updated as we research and experiment):
+
+*     Github
+*     Godot
+*     Aurora Toolset
+*     Visual Studio Code
+*     Twinery 2
+*     Use some kind of version control (GitHub)
+*     Public download use
+*     Run on as many platforms as possible (starting with PC)
+*     Explicitly support Brain Computer Interface Devices
+
+
 Code Repository & Version Handling:
 * Github: https://github.com/rpgresearch/erpg
 
