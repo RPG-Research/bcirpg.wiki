@@ -1,5 +1,7 @@
 Welcome to the erpg wiki!
 
+Main website: [[http://bcirpg.com]]
+
 Outline
 
 [[Executive Summary]]
