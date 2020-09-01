@@ -11,6 +11,7 @@ Purpose is to make it easy to create adventures for specific targeted goals in r
 Released as Open Source license with strong attribution requirements.
 
 Stages of development summary:
+
 **Phase 1**: Developer training, prototype story development, and prototype story testing to train developers, using NWN Aurora Toolset.
 
 **Phase 2**, 
