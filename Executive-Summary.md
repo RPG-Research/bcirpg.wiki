@@ -1,6 +1,12 @@
 RPG Research volunteers and other contributors will create through multiple phases of development a solo and multiplayer adventure that furthers the vision and mission statements of the organization and helps train our volunteer staff to use ERPGs to achieve these goals.
 The primary purpose of this development project is to create one of the most accessible role-playing games, designed from the beginning for accessibility, including the ultimate in accessibility: brain-computer interface controls. Allowing the participants to play the game with just their brain.
 
+We need donations to cover the expensive accessibility equipment, especially the BCI hardware, so that we can properly test our code.
+Please donate to the 501(c)3 non-profit RPG Research here:  [https://www.rpgresearch.com/donate](https://www.rpgresearch.com/donate)
+
+We also always need to grow our developer base, so if you are interested in joining as a developer, QA, or playtester to find and report bugs, please sign up as an ERPG Dev team member for RPG Research here:   [https://www.rpgresearch.com/volunteer](https://www.rpgresearch.com/volunteer)
+
+
 #PROJECT TITLE
 Ilmatar
 
