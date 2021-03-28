@@ -15,7 +15,7 @@ Object Design Diagram Tools and Standards (not quite UML)
 
 UML Diagram Tools and Standards
 
-C++ Coding Standards
+[C++ Coding Standards](https://github.com/RPG-Research/erpg/wiki/C---Coding-Standards)
 
 
 
