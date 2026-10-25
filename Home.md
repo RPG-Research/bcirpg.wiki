@@ -1,4 +1,4 @@
-Welcome to the erpg wiki!
+Welcome to the bcirpg wiki!
 
 Main website: [[http://bcirpg.com]]
 
